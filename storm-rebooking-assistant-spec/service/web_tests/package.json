@@ -1,7 +1,0 @@
-{
-  "name": "storm-rebooking-page-tests",
-  "private": true,
-  "type": "module",
-  "scripts": { "test": "node --test page.test.mjs" },
-  "devDependencies": { "jsdom": "^26.0.0" }
-}
