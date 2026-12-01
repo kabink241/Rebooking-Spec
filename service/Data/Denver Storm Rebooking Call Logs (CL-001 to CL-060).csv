@@ -1,0 +1,61 @@
+Call Log ID,Call Date,Call Start Time,Agent Name,Party Size,Waiver Eligible,Find Open Flights (minutes),Check Waiver Rules (minutes),Reseat Party (minutes),Confirm And Notify (minutes),Document Booking (minutes),Total Handle Time (minutes),Hold Time (minutes),Screens Switched (count),Outcome,Agent Note
+CL-001,2026-11-15,05:52,Rosalind Mkhize,1,TRUE,4.6,2.2,0.0,1.7,1.2,9.7,1.5,6,rebooked,Solo passenger to PHX; first open seat was on the afternoon departure.
+CL-002,2026-11-15,06:40,Kwame Adjei,2,TRUE,5.8,2.6,2.6,2.0,1.4,14.4,3.2,10,rebooked,Couple to MDW; booking screen timed out so I ran the open-seat search twice.
+CL-003,2026-11-15,07:15,Beatriz Solano,1,FALSE,4.1,4.3,0.2,1.8,1.3,11.7,2.8,9,rebooked,Ticket bought after the waiver cutoff; checked the date rules on the fare-rule screen twice.
+CL-004,2026-11-15,07:38,Miriam Vandersloot,4,TRUE,6.9,2.8,7.4,2.4,1.9,21.4,7.8,19,rebooked_split_party,"Family of four, only three adjacent seats on the DEN-PHX evening flight."
+CL-005,2026-11-15,08:26,Rosalind Mkhize,2,TRUE,5.2,2.4,2.1,1.9,1.1,12.7,2.0,11,rebooked,Two travelling together to LAS; flipped to the seat map to find a pair.
+CL-006,2026-11-15,09:10,Tomas Ikehara,1,TRUE,5.5,3.1,0.3,2.1,2.6,13.6,3.5,10,rebooked,Still finding where the waiver code goes in the notes tool.
+CL-007,2026-11-15,09:44,Kwame Adjei,3,TRUE,6.4,2.5,5.6,2.2,1.6,18.3,6.1,17,rebooked,Party of three to BWI; three seats together only on the next morning departure.
+CL-008,2026-11-15,10:21,Delphine Carraway,1,TRUE,4.8,2.9,0.0,1.9,5.6,15.2,2.4,8,rebooked,Notes tool rejected my waiver code format three times before it saved.
+CL-009,2026-11-15,11:05,Beatriz Solano,2,TRUE,5.0,2.3,2.4,1.7,1.2,12.6,1.9,9,rebooked,"Couple to SAN; seat screen showed two open but not together, so I reseated them."
+CL-010,2026-11-15,12:30,Miriam Vandersloot,1,TRUE,3.6,1.9,0.0,1.5,1.0,8.0,0.6,5,rebooked,Quick one; the next DEN-DAL flight still had open seats.
+CL-011,2026-11-15,14:12,Rosalind Mkhize,5,TRUE,7.8,3.0,8.1,2.6,2.0,23.5,9.4,22,rebooked_split_party,Party of five split 3 and 2 across the afternoon and evening MCO flights.
+CL-012,2026-11-15,16:48,Kwame Adjei,1,FALSE,5.1,3.9,0.2,1.8,1.3,12.3,2.2,8,rebooked,Passenger wanted HOU not DAL and the fare was outside the waiver; reran the search.
+CL-013,2026-11-15,17:35,Tomas Ikehara,2,FALSE,6.2,5.1,1.8,2.3,2.4,17.8,5.3,14,escalated_to_supervisor,Anytime fare outside the waiver; passenger disputed the fare difference so I escalated.
+CL-014,2026-11-15,18:20,Beatriz Solano,1,TRUE,4.4,2.0,0.0,1.6,1.1,9.1,1.0,6,rebooked,Solo to OAK; second search found a seat on the next evening flight.
+CL-015,2026-11-15,20:46,Delphine Carraway,2,TRUE,5.7,3.3,2.4,2.0,2.7,16.1,4.0,12,rebooked,Had to ask Rosalind which waiver code applies to a connecting itinerary.
+CL-016,2026-11-16,05:58,Miriam Vandersloot,1,TRUE,4.9,2.6,0.1,1.9,1.4,10.9,1.7,7,rebooked,Early caller to STL; the first two flights I searched had already sold out.
+CL-017,2026-11-16,06:33,Rosalind Mkhize,2,TRUE,5.4,2.5,2.6,1.8,1.2,13.5,3.0,11,rebooked,Mother and teen to BNA; reseated to keep them in the same row.
+CL-018,2026-11-16,07:09,Kwame Adjei,4,TRUE,7.1,2.9,7.0,2.5,1.7,21.2,8.6,20,rebooked_split_party,Family of four split 2 and 2 since no LAX flight had four seats together.
+CL-019,2026-11-16,07:42,Beatriz Solano,1,FALSE,5.3,4.2,0.0,1.7,1.3,12.5,1.4,7,rebooked,Ticket booked after the waiver cutoff so the fare difference applied.
+CL-020,2026-11-16,08:15,Tomas Ikehara,1,TRUE,5.9,3.4,0.2,2.2,4.9,16.6,2.9,9,rebooked,Notes tool froze after confirm and I retyped the whole booking note.
+CL-021,2026-11-16,08:47,Miriam Vandersloot,2,TRUE,4.7,2.2,2.2,1.6,1.1,11.8,1.2,8,rebooked,Couple to PHX took the first open pair on the midday flight.
+CL-022,2026-11-16,09:20,Delphine Carraway,2,TRUE,6.0,,2.2,2.1,2.5,15.6,3.8,13,rebooked,Forgot to start the fare-rule step timer; waiver was checked before quoting.
+CL-023,2026-11-16,09:55,Kwame Adjei,1,FALSE,4.0,4.8,0.0,1.9,1.5,12.2,2.6,10,rebooked,Original flight not on the waiver list; walked the fare difference on the fare-rule screen.
+CL-024,2026-11-16,10:30,Rosalind Mkhize,3,TRUE,6.6,2.7,5.9,2.3,1.5,19.0,6.9,18,rebooked,Three travelling to MDW; reseated twice when the middle seat disappeared.
+CL-025,2026-11-16,11:12,Beatriz Solano,1,TRUE,3.2,1.6,0.0,1.4,0.9,7.1,0.4,4,rebooked,Simple solo rebook to DAL on the next flight out.
+CL-026,2026-11-16,12:40,Miriam Vandersloot,2,TRUE,5.6,2.8,2.0,1.9,1.3,13.6,2.7,11,rebooked,Searched three departure times before seats opened on the evening LAS flight.
+CL-027,2026-11-16,14:05,Tomas Ikehara,1,TRUE,5.0,3.2,0.0,2.0,2.3,12.5,2.1,8,rebooked,Asked a lead to confirm the waiver code before I saved the note.
+CL-028,2026-11-16,15:38,Kwame Adjei,2,TRUE,4.3,2.4,2.5,1.8,1.2,12.2,1.8,9,rebooked,Pair to SMF; had to reseat once after the seat map refreshed.
+CL-029,2026-11-16,17:22,Rosalind Mkhize,3,TRUE,6.3,2.0,4.6,,,12.9,4.2,15,call_abandoned,Passenger hung up while I was still paging through open seats.
+CL-030,2026-11-16,19:50,Delphine Carraway,1,TRUE,4.5,2.6,0.0,1.8,2.2,11.1,1.6,7,rebooked,Solo to HOU; took a while to find the storm waiver code list.
+CL-031,2026-11-17,05:44,Kwame Adjei,1,TRUE,5.2,2.3,0.0,1.7,1.2,10.4,1.3,7,rebooked,First call of the shift; the morning DEN-MDW flight had one seat left.
+CL-032,2026-11-17,06:21,Beatriz Solano,6,TRUE,8.6,3.1,8.4,2.9,2.1,25.1,10.4,22,rebooked_split_party,Party of six to MCO split 4 and 2 across two days after the seat screen refreshed.
+CL-033,2026-11-17,06:58,Miriam Vandersloot,1,FALSE,4.6,5.3,0.0,2.0,1.4,13.3,2.9,11,rebooked,Wanna Get Away Plus fare outside the waiver; priced the difference on the fare-rule screen.
+CL-034,2026-11-17,07:33,Rosalind Mkhize,2,TRUE,5.5,2.6,2.3,1.9,1.2,13.5,2.9,12,rebooked,Couple wanted to sit together; reseated after the first pair dropped off.
+CL-035,2026-11-17,08:09,Tomas Ikehara,3,TRUE,6.8,3.0,6.2,2.4,2.8,21.2,7.3,19,rebooked,Three to LAS fitted one flight but I moved seats twice to get them in one row.
+CL-036,2026-11-17,08:44,Kwame Adjei,2,FALSE,4.9,4.4,2.3,1.7,1.1,14.4,1.5,9,rebooked,Travel dates outside the waiver window; walked the couple through the fare difference.
+CL-037,2026-11-17,09:16,Delphine Carraway,1,TRUE,5.1,2.8,0.0,2.0,5.9,15.8,2.2,8,rebooked,Booking note template would not load so I typed the waiver note by hand.
+CL-038,2026-11-17,09:52,Beatriz Solano,2,TRUE,5.8,2.5,2.4,1.9,1.3,16.9,3.1,11,rebooked,Seat screen dropped my session mid-search and I had to log back in.
+CL-039,2026-11-17,10:27,Miriam Vandersloot,4,TRUE,7.4,2.9,7.8,2.6,1.8,22.5,9.1,21,rebooked_split_party,"Family of four, only three adjacent seats, so one parent moved to the later DEN-BWI flight."
+CL-040,2026-11-17,11:05,Rosalind Mkhize,1,TRUE,4.2,2.0,0.0,1.6,1.0,8.8,0.9,6,rebooked,Solo to LAX on the next morning flight; no waiver questions.
+CL-041,2026-11-17,12:48,Kwame Adjei,2,TRUE,5.3,2.7,1.9,1.8,,13.1,2.5,10,rebooked,Got pulled to the next call before I stopped the documentation timer.
+CL-042,2026-11-17,14:30,Tomas Ikehara,2,FALSE,6.5,5.4,2.1,2.4,2.6,19.0,6.0,15,escalated_to_supervisor,Passenger wanted a refund instead of paying the fare difference; sent to supervisor.
+CL-043,2026-11-17,16:15,Beatriz Solano,1,TRUE,3.9,1.8,0.0,1.5,1.1,8.3,4.4,6,rebooked,Long hold while the booking screen reloaded; rebooked on the next LAX flight.
+CL-044,2026-11-17,18:02,Delphine Carraway,2,TRUE,5.6,3.0,2.5,2.1,2.4,15.6,3.7,13,rebooked,Pair to OAK; flipped between seat and booking screens to hold two seats together.
+CL-045,2026-11-17,20:34,Rosalind Mkhize,1,TRUE,4.7,2.3,0.0,1.8,1.2,10.0,1.4,7,rebooked,Late caller to SAN; a flight on the 19th was the first with an open seat.
+CL-046,2026-11-18,05:47,Miriam Vandersloot,2,FALSE,5.0,4.1,1.8,1.7,1.2,13.8,1.9,10,rebooked,Couple to BWI booked after the waiver cutoff; priced the fare difference.
+CL-047,2026-11-18,06:25,Kwame Adjei,3,TRUE,7.2,2.6,6.8,2.5,1.6,20.7,7.7,20,rebooked_split_party,Party of three split 2 and 1 on DEN-STL flights an hour apart.
+CL-048,2026-11-18,07:02,Tomas Ikehara,1,TRUE,4.4,2.9,0.0,1.9,2.5,11.7,1.8,7,rebooked,Second-guessed the waiver code after a warning on the fare-rule screen.
+CL-049,2026-11-18,07:40,Beatriz Solano,2,TRUE,5.9,2.7,2.7,2.0,1.3,14.6,3.4,13,rebooked,Couple with checked bags; reseated to keep them together on the later LAS flight.
+CL-050,2026-11-18,08:13,Rosalind Mkhize,1,FALSE,4.3,4.6,0.0,1.8,1.3,12.0,2.7,10,rebooked,Had to re-read waiver wording for an Anytime fare before quoting the fare difference.
+CL-051,2026-11-18,08:49,Delphine Carraway,1,TRUE,5.4,3.2,0.0,2.1,2.6,13.3,2.3,9,rebooked,Checked the waiver twice because the fare class showed differently on each screen.
+CL-052,2026-11-18,09:21,Miriam Vandersloot,5,TRUE,8.1,3.3,7.9,2.7,2.0,24.0,10.1,22,escalated_to_supervisor,Party of five refused to split across flights; supervisor approved a next-day option.
+CL-053,2026-11-18,10:02,Kwame Adjei,1,TRUE,4.8,2.1,0.0,1.6,1.1,9.6,1.1,6,rebooked,Solo to PHX on the next flight; nothing unusual on this one.
+CL-054,2026-11-18,10:44,Beatriz Solano,4,TRUE,7.0,2.8,6.5,2.3,1.7,20.3,7.0,18,rebooked,Family of four fitted together on the 20th after two full flights.
+CL-055,2026-11-18,11:30,Tomas Ikehara,2,TRUE,5.6,2.4,2.3,,,10.3,2.0,11,call_abandoned,Line dropped while I was moving the second passenger on the seat screen.
+CL-056,2026-11-18,13:15,Rosalind Mkhize,2,TRUE,4.6,2.3,2.4,1.8,1.1,12.2,1.7,9,rebooked,Pair to MDW; reseated once to get two seats in the same row.
+CL-057,2026-11-18,15:02,Miriam Vandersloot,1,TRUE,3.5,1.7,0.0,1.4,1.0,7.6,0.5,4,rebooked,Easy solo rebook to DAL on the evening flight.
+CL-058,2026-11-18,17:10,Delphine Carraway,2,FALSE,6.1,4.9,2.2,2.2,2.6,18.0,4.6,14,rebooked,Fare class outside the waiver; checked with a lead before quoting the difference.
+CL-059,2026-11-18,18:45,Kwame Adjei,1,FALSE,5.0,4.0,0.3,1.9,1.3,12.5,1.6,8,rebooked,Original flight was not on the waiver list; checked the fare-rule screen twice.
+CL-060,2026-11-18,21:38,Beatriz Solano,2,TRUE,5.4,2.6,2.0,1.8,1.2,13.0,2.4,11,rebooked,Couple to LAS on the 19th; seats together on the first search.
